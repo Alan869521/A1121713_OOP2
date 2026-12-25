@@ -568,24 +568,3 @@ java DiceGameHub
 
 這些是編譯及 Socket 通訊測試結果；實際 Swing 畫面的排版仍需在你的 VS Code／Windows 環境確認。
 
-## 七、Reflection 可以記錄什麼？
-
-這次很適合記錄「如何在原本的雙人遊戲中，新增一個與擲骰互不干擾的聊天室」。
-
-我建議你真正理解並測試後，思考這三個問題：
-
-1. 為什麼聊天室要新增 `SAY` 指令，而不是直接使用原本的 `ROLL`？
-2. 為什麼 `broadcast()` 會連發話者本人也一起通知？
-3. 為什麼聊天訊息要先傳給 Server，再由 Server 廣播，而不是 Client A 直接傳給 Client B？
-
-其中第三題最能連結老師在網路程式設計講義教的 **Client–Server Architecture（客戶端－伺服器架構）**。
-
-**我們現在可以先進行實際操作測試。** 你把新版兩個檔案放進 VS Code，先成功編譯、啟動 Server，接著開啟兩個 Client，確認聊天室能互相傳送中文訊息。這樣你不只是完成延伸作業，也能用實際操作驗證自己理解的通訊流程。
-
-📦 **Files delivered** · 2026-12-25 17:48
-- 📎 **骰子遊戲_豹子加聊天室_完整程式.zip** · ZIP
-- 📎 **DiceGameHub.java** · dice_chat · JAVA
-- 📎 **LeopardDiceServer.java** · dice_chat · JAVA
-
----
-Powered by [AI Exporter](https://saveai.net)
